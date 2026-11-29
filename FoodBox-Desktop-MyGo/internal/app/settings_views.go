@@ -6,6 +6,7 @@ import (
 	"time"
 
 	"github.com/egoist/mygo"
+	"github.com/egoist/mygo/plugins/updater"
 	"github.com/egoist/mygo/ui"
 
 	"github.com/gij072858-cmd/foodbox-go/internal/design"
@@ -162,6 +163,11 @@ func (a *App) settingsPage(c *ui.Context, p design.Palette) {
 				ui.Text(c, local).FontSize(12).TextColor(p.Muted)
 				ui.Text(c, "离线单机，没有账号与云端同步。").FontSize(11).TextColor(p.Faint)
 			})
+			settingsRule(c)
+			if row := design.SettingsLinkRow(c, p, "settings-update", "检查更新", "",
+				func() { settingsChevron(c, p) }); row.Clicked() {
+				updater.CheckForUpdates()
+			}
 		}))
 
 		a.settingsGroupIn(c, 6, design.SettingsGroup(c, p, "视频播放", func() {
