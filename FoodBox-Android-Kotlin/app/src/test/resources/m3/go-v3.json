@@ -1,0 +1,159 @@
+{
+  "app": "foodbox",
+  "formatVersion": 3,
+  "schemaVersion": 19,
+  "engineSchemaVersion": 3,
+  "appVersion": "go-interop",
+  "exportedAt": "2026-11-27T09:25:00.3686033Z",
+  "counts": {
+    "cookJournal": 1,
+    "items": 1,
+    "memberProfiles": 0,
+    "profiles": 1,
+    "recipes": 1,
+    "records": 1,
+    "scheduleItems": 1,
+    "sichuProfiles": 0,
+    "steps": 1,
+    "userProfiles": 0
+  },
+  "tables": {
+    "cookJournal": [
+      {
+        "createdAt": "2026-01-03T04:05:06Z",
+        "date": "2026-01-03",
+        "id": 1,
+        "note": "好吃",
+        "photoPaths": [],
+        "recordIds": [
+          1
+        ],
+        "updatedAt": "2026-11-27T09:24:11Z"
+      }
+    ],
+    "items": [
+      {
+        "barcode": null,
+        "category": "蔬菜",
+        "createdAt": "2026-11-27T09:24:11Z",
+        "expireAt": null,
+        "granularLevel": null,
+        "id": 7,
+        "imagePath": null,
+        "introHow": null,
+        "introStore": null,
+        "introTip": null,
+        "introWhat": null,
+        "isCustom": true,
+        "isDepleted": false,
+        "kind": "ingredient",
+        "name": "番茄",
+        "note": null,
+        "opened": null,
+        "quantity": 2,
+        "quantityMode": "precise",
+        "shelfLifeDays": null,
+        "storageLocation": "fridge",
+        "storedAt": "2026-01-02T03:04:05Z",
+        "unit": "个",
+        "updatedAt": "2026-11-27T09:24:11Z"
+      }
+    ],
+    "memberProfiles": [],
+    "profiles": [
+      {
+        "avatarPath": null,
+        "backgroundPath": null,
+        "cookedRecipeIds": [],
+        "favoriteRecipeIds": [
+          3
+        ],
+        "id": 1,
+        "nickname": "旧用户",
+        "reminderMode": "vibrate",
+        "totalMeals": 0,
+        "wantedRecipeIds": [],
+        "xp": 30
+      }
+    ],
+    "recipes": [
+      {
+        "baseServings": 2,
+        "coverImagePath": null,
+        "createdAt": "2026-01-02T03:04:05Z",
+        "cuisine": null,
+        "difficulty": "easy",
+        "durationMinutes": null,
+        "id": 3,
+        "ingredients": [
+          {
+            "amount": 2,
+            "isRequired": true,
+            "isSeasoning": false,
+            "name": "番茄",
+            "unit": "个"
+          }
+        ],
+        "intro": null,
+        "isDish": true,
+        "mainCategory": null,
+        "moodTag": null,
+        "name": "旧菜",
+        "region": null,
+        "reviewStatus": "accepted",
+        "seasonMonths": [
+          1,
+          2
+        ],
+        "sharedAt": null,
+        "sharerName": null,
+        "source": "official",
+        "sourceAuthor": null,
+        "sourcePlatform": null,
+        "sourceUrl": null,
+        "updatedAt": "2026-11-27T09:24:11Z",
+        "versionGroup": null
+      }
+    ],
+    "records": [
+      {
+        "completedAt": "2026-01-03T04:05:06Z",
+        "id": 1,
+        "note": null,
+        "recipeId": 3,
+        "sessionSeconds": 600,
+        "xpGained": 12
+      }
+    ],
+    "scheduleItems": [
+      {
+        "addedAt": "2026-01-02T03:04:05Z",
+        "id": 1,
+        "meal": "",
+        "plannedFor": null,
+        "recipeId": 3,
+        "servings": 1,
+        "status": "pending"
+      }
+    ],
+    "sichuProfiles": [],
+    "steps": [
+      {
+        "completionCue": null,
+        "durationMinutes": null,
+        "id": 9,
+        "instruction": "切块",
+        "note": null,
+        "orderIndex": 1,
+        "photoPaths": [],
+        "recipeId": 3,
+        "resources": [
+          "board"
+        ],
+        "safetyTag": "none",
+        "videoPath": null
+      }
+    ],
+    "userProfiles": []
+  }
+}

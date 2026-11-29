@@ -1,0 +1,17 @@
+# 构建产物
+build/
+.gradle/
+.kotlin/
+
+# 本机环境
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# 本地出图、验收与发布文件
+/FoodBox-RecipeImages_0[1-6]/
+/tmp_shots/
+/.signing/
+/release/
