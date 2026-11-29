@@ -8,6 +8,7 @@ import androidx.compose.ui.*
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.gij072858.foodbox.BuildConfig
+import com.gij072858.foodbox.MainActivity
 import com.gij072858.foodbox.core.design.*
 import com.gij072858.foodbox.core.domain.Prefs
 import com.gij072858.foodbox.core.data.secret.SecretKeyName
@@ -19,6 +20,7 @@ import kotlinx.serialization.json.*
 
 @Composable fun SettingsScreen(vm: M3ViewModel, prefs: Prefs, actions: PrefActions, back: () -> Unit, open: (String) -> Unit, probe: () -> Unit) {
     val overlay = LocalOverlay.current
+    val activity = LocalContext.current as? MainActivity
     var working by remember { mutableStateOf(false) }
     var aiReady by remember { mutableStateOf<Boolean?>(null) }
     LaunchedEffect(Unit) {
@@ -78,6 +80,10 @@ import kotlinx.serialization.json.*
         item("about") {
             Spacer(Modifier.height(16.dp))
             GlassSection(title = "关于", hint = "食匣 ${BuildConfig.VERSION_NAME}") {
+                if (activity != null) {
+                    ActionRow("检查更新") { activity.checkForUpdates() }
+                    HairlineDivider()
+                }
                 ActionRow("开源协议") { open("licenses") }; HairlineDivider()
                 ActionRow("验收台", probe)
             }
