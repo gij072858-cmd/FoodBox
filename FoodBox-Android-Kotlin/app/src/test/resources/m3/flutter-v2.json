@@ -1,0 +1,37 @@
+{
+	  "app": "foodbox",
+	  "formatVersion": 2,
+	  "schemaVersion": 19,
+	  "tables": {
+	    "items": [
+	      {"id": 7, "name": "番茄", "category": "蔬菜", "kind": "ingredient",
+	       "quantityMode": "precise", "quantity": 2, "unit": "个",
+	       "storedAt": "2026-01-02T03:04:05Z", "isCustom": true, "isDepleted": false}
+	    ],
+	    "recipes": [
+	      {"id": 3, "name": "旧菜", "difficulty": "easy", "seasonMonths": [1, 2],
+	       "ingredients": [{"name": "番茄", "amount": 2, "unit": "个",
+	                        "isRequired": true, "isSeasoning": false}],
+	       "isDish": null, "createdAt": "2026-01-02T03:04:05Z"}
+	    ],
+	    "steps": [
+	      {"id": 9, "recipeId": 3, "orderIndex": 1, "instruction": "切块",
+	       "resources": ["board"], "safetyTag": "none", "photoPaths": []}
+	    ],
+	    "scheduleItems": [
+	      {"recipeId": 3, "servings": 1, "status": "pending",
+	       "addedAt": "2026-01-02T03:04:05Z"}
+	    ],
+	    "records": [
+	      {"recipeId": 3, "completedAt": "2026-01-03T04:05:06Z",
+	       "xpGained": 12, "sessionSeconds": 600}
+	    ],
+	    "profiles": [
+	      {"id": 1, "nickname": "旧用户", "xp": 30, "favoriteRecipeIds": [3]}
+	    ],
+	    "cookJournal": [
+	      {"date": "2026-01-03", "photoPaths": [], "recordIds": [1],
+	       "note": "好吃", "createdAt": "2026-01-03T04:05:06Z"}
+	    ]
+	  }
+	}

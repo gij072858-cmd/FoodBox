@@ -1,0 +1,994 @@
+{
+  "recipes": [
+    {
+      "baseServings": 2,
+      "cuisine": "家常菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 1,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "猪肉",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "青椒",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "猪肉",
+      "name": "青椒肉丝",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "青椒肉丝"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快手菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 2,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡胸肉",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "黑胡椒",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "鸡肉",
+      "name": "香煎鸡胸",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "香煎鸡胸"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "炖菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 3,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "五花肉",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "冰糖",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "猪肉",
+      "name": "红烧肉",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "红烧肉"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "蒸菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 4,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鲈鱼",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "葱",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "鱼类",
+      "name": "清蒸鲈鱼",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "清蒸鲈鱼"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快手菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 5,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "西兰花",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "大蒜",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "蔬菜",
+      "name": "蒜蓉西兰花",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "蒜蓉西兰花"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快炒",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 6,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "香菇",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "青菜",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "菌菇",
+      "name": "香菇青菜",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "香菇青菜"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快手菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 7,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "白菜",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "醋",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "蔬菜",
+      "name": "醋溜白菜",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "醋溜白菜"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "汤羹",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 8,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "番茄",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡蛋",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "蛋类",
+      "name": "番茄蛋花汤",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "番茄蛋花汤"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "汤羹",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 9,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "紫菜",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡蛋",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "蛋类",
+      "name": "紫菜蛋花汤",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "紫菜蛋花汤"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "汤羹",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 10,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "冬瓜",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "排骨",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "猪肉",
+      "name": "冬瓜排骨汤",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "冬瓜排骨汤"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快手菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 11,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "米饭",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡蛋",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "胡萝卜",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "主食",
+      "name": "黄金蛋炒饭",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "黄金蛋炒饭"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "家常菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 12,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "面条",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "牛肉",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "番茄",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "主食",
+      "name": "番茄牛肉面",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "番茄牛肉面"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "家常菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 13,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "大米",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "皮蛋",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "瘦肉",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "主食",
+      "name": "皮蛋瘦肉粥",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "皮蛋瘦肉粥"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "凉菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 14,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡腿",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "辣椒",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "鸡肉",
+      "name": "口水鸡（川味）",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "口水鸡"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "凉菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 15,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡腿",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "芝麻",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "鸡肉",
+      "name": "口水鸡（粤味）",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "口水鸡"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "凉菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 16,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "酱油",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "蒜",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": false,
+      "mainCategory": "蔬菜",
+      "name": "万能蘸酱",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "万能蘸酱"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快手菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 17,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡腿",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "干辣椒",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "鸡肉",
+      "name": "辣子鸡",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "辣子鸡"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快手菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 18,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "鸡腿",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "花生米",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "鸡肉",
+      "name": "宫保鸡丁",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "宫保鸡丁"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "快手菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 19,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "咸菜",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "猪肉",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "猪肉",
+      "name": "咸菜炒肉",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "咸菜炒肉"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "汤羹",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 20,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "猪肝",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "菠菜",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "猪肉",
+      "name": "猪肝汤",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "猪肝汤"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "汤羹",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 21,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "番茄",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "豆腐",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "豆制品",
+      "name": "番茄豆腐汤",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "番茄豆腐汤"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "汤羹",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 22,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "冬瓜",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "海带",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "蔬菜",
+      "name": "冬瓜海带汤",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "冬瓜海带汤"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "家常菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 23,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "时蔬",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "蔬菜",
+      "name": "清炒时蔬",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "清炒时蔬"
+    },
+    {
+      "baseServings": 2,
+      "cuisine": "家常菜",
+      "difficulty": "",
+      "durationMinutes": 20,
+      "id": 24,
+      "ingredients": [
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "豆腐",
+          "unit": "g"
+        },
+        {
+          "amount": 100,
+          "amountProvenance": "",
+          "grams": null,
+          "isRequired": true,
+          "isSeasoning": false,
+          "name": "青椒",
+          "unit": "g"
+        }
+      ],
+      "intro": "",
+      "isDish": true,
+      "mainCategory": "豆制品",
+      "name": "家常豆腐",
+      "region": "",
+      "seasonMonths": null,
+      "source": null,
+      "steps": null,
+      "versionGroup": "家常豆腐"
+    }
+  ],
+  "scenarios": [
+    {
+      "ids": [
+        1,
+        5,
+        8
+      ],
+      "name": "default"
+    },
+    {
+      "ids": [
+        2,
+        5,
+        8
+      ],
+      "name": "halal"
+    },
+    {
+      "ids": [
+        24,
+        5,
+        20
+      ],
+      "name": "vegetarian"
+    },
+    {
+      "ids": [
+        1,
+        5,
+        8
+      ],
+      "name": "peanut"
+    },
+    {
+      "ids": [
+        1,
+        5,
+        8
+      ],
+      "name": "gout"
+    },
+    {
+      "ids": [
+        2,
+        5,
+        8
+      ],
+      "name": "acute"
+    },
+    {
+      "ids": [
+        1,
+        2,
+        5
+      ],
+      "name": "custom"
+    },
+    {
+      "ids": [
+        11,
+        8
+      ],
+      "name": "oneBowl"
+    },
+    {
+      "ids": [
+        2,
+        5,
+        8
+      ],
+      "name": "safe"
+    },
+    {
+      "ids": [
+        1,
+        6,
+        9
+      ],
+      "name": "explore"
+    },
+    {
+      "ids": [
+        2,
+        6,
+        8
+      ],
+      "name": "stock"
+    },
+    {
+      "ids": [
+        2,
+        6,
+        8
+      ],
+      "name": "recent"
+    },
+    {
+      "ids": [
+        1,
+        5,
+        8,
+        2,
+        6,
+        9
+      ],
+      "name": "twoMeals"
+    }
+  ]
+}
